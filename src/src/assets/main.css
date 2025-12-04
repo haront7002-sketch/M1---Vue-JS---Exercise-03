@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #fdf1f9 0%, #f8e6ff 40%, #eef2ff 100%);
+  font-family: "Cinzel", serif;
+  color: #fc99d6;
+}
+
+.card, .controls input, button {
+  box-shadow: 0 4px 12px rgb(255, 107, 218);
+}
+
+button {
+  background: #fdf3ff;
+  border: 1px solid #e9c3f2;
+  color: #ff69e1;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #f8d7ff;
+  transform: translateY(-3px);
+}
+
+input {
+  padding: 10px 14px;
+  flex: 1;
+  border-radius: 30px;          
+  border: 2px solid #ffd1f3;    
+  background: #fff;             
+  color: #ff9cd4;              
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  border-color: #ff70d2;
+  box-shadow: 0 0 8px rgba(255, 154, 218, 0.84);
+}
+
+
+.app {
+  padding-top: 80px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
